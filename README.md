@@ -1,4 +1,4 @@
-# BlackHoleWallpaper
+<h1 align="center"> BlackHole </h1>
 
 <p align="center">
   <img src="docs/preview.png" width="720" alt="Vista previa de BlackHoleWallpaper en ASCII art monocromático">
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge" alt="MIT License">
 </p>
 
-Fondo animado nativo para Windows 10 y Windows 11 escrito en **C** y **Direct3D 11 + HLSL**, diseñado para renderizar un agujero negro en **ASCII art monocromático** a ~12 FPS (estilo *Spider-Man: Across the Spider-Verse*) de forma pixel-perfect y con consumo prácticamente nulo, evitando motores pesados como WebView2/Chromium o el renderizado en CPU de Rainmeter.
+Fondo animado nativo para Windows 10 y Windows 11 escrito en **C** y **Direct3D 11 + HLSL**, diseñado para renderizar un agujero negro en **ASCII art monocromático** a 12 FPS (estilo *Spider-Man: Across the Spider-Verse*) de forma pixel-perfect y con consumo prácticamente nulo, evitando motores pesados como WebView2/Chromium o el renderizado en CPU de Rainmeter u otras opciones para fondos personalizados.
 
 ## Alcance y rendimiento
 
