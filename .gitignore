@@ -1,0 +1,12 @@
+# Binarios y artefactos de compilacion
+*.exe
+*.res
+*.o
+*.obj
+*.pdb
+*.ppm
+
+# Archivos locales / editor
+.vscode/
+*.log
+*.tmp
